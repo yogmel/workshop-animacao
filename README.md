@@ -1,3 +1,5 @@
+
+
 # Workshop Animações em CSS
 
 Repositório referente ao Workshop de Animações em CSS, ministrado no dia 15/02/2019 na bancada da Codamos, durante a Campus Party 2019, em São Paulo.
@@ -20,6 +22,7 @@ Também é necessário ter um **IDE ou editor de texto**, como Visual Studio Cod
 2. Existem duas pastas:
     1. _public-alunos_: arquivos com toda estrutura HTML e com comentários em CSS, sem propriedades de animação. Bom pra quem quer praticar.
     2. _public-resolvido_: arquivos com estrutura completa de HTML e CSS, com animações prontas. Bom pra consulta ou estudo.
+3. Para visualizar o projeto, abra o arquivo `index.html` da pasta escolhida em um navegador web.
 
 ![Slide apresentando @keyframes, usado para animações mais complexas](./readme-img/img05.png)
 
